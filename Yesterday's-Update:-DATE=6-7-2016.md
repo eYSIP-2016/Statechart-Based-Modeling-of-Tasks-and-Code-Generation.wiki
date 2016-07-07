@@ -1,0 +1,8 @@
+Since we are generating code in C successfully in yakindu.
+We tried to modify this code for arduino. We had installed arduino plugin for yakindu but it dint work.
+So we came up with this. We installed latest version of ECLIPSE NEON (MODELING TOOL PACKAGE) and we followed every step given in Marco's blog(http://scholtyssek.blogspot.in/2013/10/yakindu-statechart-tools-arduino.html).
+We installed arduino and AVR plugin for ECLIPSE NEON as he mentioned.
+But according to him we should get hammer sign for  building the code and AVR sign to upload the code.But we dint get this things. The same procedure we tried with ECLIPSE MARS2 also. But we failed to get this things in the same.
+Then in last we tried the same thing with ECLIPSE MARS2 but with C/C++ package and we are getting hammer sigh to build the code and AVR sign to upload the code. We tried this package with simple blinking led code but we are getting lots of errors.
+We dont know how to solve this issue. After adding the glue code given by Marco no. of errors are increasing.
+We even tried to find out his own project that he has uploaded on http://code.google.com/a/eclipselabs.org/p/yakindu/source/checkout this link. But project is not here, it is somewhere else on the web. So we are still  facing the same problem.
