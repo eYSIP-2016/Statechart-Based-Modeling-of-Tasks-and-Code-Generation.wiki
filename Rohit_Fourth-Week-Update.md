@@ -1,3 +1,4 @@
+# July 6
 Since we are generating code in C successfully in yakindu.
 We tried to modify this code for arduino. We had installed arduino plugin for yakindu but it dint work.
 So we came up with this. We installed latest version of ECLIPSE NEON (MODELING TOOL PACKAGE) and we followed every step given in Marco's blog(http://scholtyssek.blogspot.in/2013/10/yakindu-statechart-tools-arduino.html).
