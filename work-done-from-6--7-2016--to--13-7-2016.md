@@ -37,13 +37,14 @@ a. We are not able to catch the generated event at the required state.
 WORK DONE FROM 14/7/2016 TO 16/7/2016
 
 1. After doing  some research and experiments we have find the solution of the those problems 
-  T1. he problem was generated event was not able to catch by the respective state ,And the solution is                                                           
-a) It is not possible to generate an event in one region composite state and then again catch it in the same region
+  T1. he problem was generated event was not able to catch by the respective state ,And the solution is
+                                                        
+ It is not possible to generate an event in one region composite state and then again catch it in the same region
    of the composite state. But we can generate event in one region and catch it in the other region.
-b) This  thing is possible in Orthogonal state ,as it can have to or more region .And it can run all the region
+ This  thing is possible in Orthogonal state ,as it can have to or more region .And it can run all the region
   simultaneously.
-c) but the event raising and event capturing work only one specific flow(i.e: from left to right )
-d) The event will be captured only when it have rise from the left side of the region,It will not be able to catch the 
+ but the event raising and event capturing work only one specific flow(i.e: from left to right ).
+ The event will be captured only when it have rise from the left side of the region,It will not be able to catch the 
   generated if it has been raise from the left side of the region.
 
 WORK DONE ON 17/7/2016
