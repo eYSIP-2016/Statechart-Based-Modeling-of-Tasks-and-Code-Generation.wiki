@@ -11,3 +11,6 @@ We even tried to find out his own project that he has uploaded on http://code.go
 
 # July 7
 Yesterday we were working on QM modeling tool. We have created new simple blinking LED example for arduino UNO and we generte the code. It was perfectly working on UNO as well as MEGA. Since QM modeling tool is specially made for event driven arduino programming, so this things were obvious. But we tried to make generated code firebird V compatible. We added some glue code like initializing the port for Buzzer,and we compiled it. We dint get any error but dint get any output after burning the code in firebird V. And here we failed yesterday. Now we have got few more pdf's for QM modeling tool. Now our aim is to understand the code in better way.
+
+# July 8 To July 10
+In two days we have completed the report of the things that we have studied to learn the statechrat concepts. The required pdf file of report has been sent to my mentor Naveen Cherupally.
