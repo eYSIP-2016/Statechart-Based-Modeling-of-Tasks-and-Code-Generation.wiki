@@ -56,3 +56,8 @@ WORK DONE FROM 18/7/2016 TO 19/7/2016
 
 1. Second statechart model (Hazardous_Waste_Disposal) has been completed.
 2. Now we are starting to analyse the generated code.  
+
+WORK DONE ON 20/7/2016 AND 21/7/2016
+
+1.Done with the Hazardous_Waste_Disposal state chart model.
+2.Started with report work
